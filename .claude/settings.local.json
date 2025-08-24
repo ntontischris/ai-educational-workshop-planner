@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(/c:\\Users\\ΚΔΑΠ 3\\Desktop\\ai-educational-workshop-planner (1)\\scrren/**)",
+      "Bash(npm install:*)",
+      "mcp__github_com_supabase-community_supabase-mcp__apply_migration",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  },
+  "enabledMcpjsonServers": [
+    "github.com/supabase-community/supabase-mcp",
+    "github.com/stripe/agent-toolkit"
+  ]
+}

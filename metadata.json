@@ -1,0 +1,5 @@
+{
+  "name": "AI Educational Workshop Planner",
+  "description": "An AI-powered web application that generates complete, sequential lesson plans for educational workshops. Users specify a topic, target age group, and the number of lessons, and the AI provides ready-to-use material for teachers, all in Greek.",
+  "requestFramePermissions": []
+}
